@@ -26,7 +26,7 @@
   <tr>
     <td><b>Programming Languages:</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=javascript,typescript,c#,dart,kotlin,swift" />
+      <img src="https://skillicons.dev/icons?i=javascript,typescript,cs,dart,kotlin,swift,java,cpp,python" />
     </td>
     <td rowspan="8">
       <img src="https://i.pinimg.com/originals/06/60/ef/0660efe82fa3da42ed56eef013171835.gif" height="500" width="400" />
@@ -35,7 +35,7 @@
   <tr>
     <td><b>Frameworks:</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,react,nodejs,redux,flutter,net" />
+      <img src="https://skillicons.dev/icons?i=react,nodejs,redux,flutter,net" />
     </td>
   </tr>
   <tr>
